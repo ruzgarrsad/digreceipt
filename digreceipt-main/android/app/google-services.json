@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "519081915200",
+    "project_id": "digreceipt-f5ab0",
+    "storage_bucket": "digreceipt-f5ab0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:519081915200:android:9964a97ca40e6c9f0940a5",
+        "android_client_info": {
+          "package_name": "com.digreceipt.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "519081915200-p10mb1kqn8caka7qdqcv81d9f7iqmi72.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.digreceipt.app",
+            "certificate_hash": "a65adbea1cf043e0cefbaad8327f83db501af2f6"
+          }
+        },
+        {
+          "client_id": "519081915200-o9qrhtb09d7ek4d7hd7hu9gh0uhoef33.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2iyrO1w9_T_1BDFC3XSsX_Kahmhs5zLE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "519081915200-o9qrhtb09d7ek4d7hd7hu9gh0uhoef33.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
